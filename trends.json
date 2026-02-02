@@ -1,0 +1,35 @@
+{
+  "version": "trends-1",
+  "moods": [
+    {
+      "id": "zen",
+      "label": "Zen / Meditative",
+      "tags": ["calm", "minimal", "soft"],
+      "thumb": "/thumbs/moods/zen.jpg"
+    }
+  ],
+  "lighting_styles": [
+    {
+      "id": "candlelight",
+      "label": "Candlelight",
+      "tags": ["warm", "moody", "romantic", "interior"],
+      "thumb": "/thumbs/lighting/candlelight.jpg"
+    }
+  ],
+  "interior_styles": [
+    {
+      "id": "brutalist",
+      "label": "Brutalist",
+      "tags": ["interior", "concrete", "raw", "monolithic"],
+      "thumb": "/thumbs/interior_styles/brutalist.jpg"
+    }
+  ],
+  "style_presets": [
+    {
+      "id": "moody_hospitality",
+      "label": "Hospitality Mood (Cinematic Warmth)",
+      "tags": ["interior", "hospitality", "cinematic", "moody"],
+      "thumb": "/thumbs/style_presets/moody_hospitality.jpg"
+    }
+  ]
+}
